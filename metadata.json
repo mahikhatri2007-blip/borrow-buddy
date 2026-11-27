@@ -1,0 +1,6 @@
+{
+  "name": "BorrowBuddy",
+  "description": "Don't Buy It. Borrow It! A secure, AI-powered college campus borrowing and lending platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
